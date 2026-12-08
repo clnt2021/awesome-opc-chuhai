@@ -108,6 +108,7 @@
 - [Brave Search MCP Server](https://github.com/brave/brave-search-mcp-server) — Brave 官方搜索服务器，给 Agent 补充带出处的网页检索，适合做调研型功能和核对公开信息。
 - [Sentry Toolkit (MCP)](https://github.com/getsentry/toolkit) — Sentry 官方工具集（含 MCP），适合上线后让 Agent 直接查看报错和性能问题。
 - [Stripe MCP](https://docs.stripe.com/mcp) — Stripe 官方 MCP 文档与托管服务，让 Agent 在授权范围内查询和操作收款相关 API，适合调试结账、订阅和退款，而不是把密钥写进提示词。
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) — MIT 开源 MCP 服务器与 Ed25519 API（文档端点 `https://imbawallet.com/mcp/docs` 免密钥可用），支持 AI Agent 用 USDT/TON/BTC 发行虚拟 Visa/Mastercard 卡、购买 150+ 国旅行 eSIM 与 20,000+ 礼品卡。
 
 <a id="hosting--sites--建站与托管" name="hosting--sites--建站与托管"></a>
 
